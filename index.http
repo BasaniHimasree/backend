@@ -1,0 +1,32 @@
+### Get all users
+GET http://localhost:3000/users/ 
+
+
+### Get one user
+GET http://localhost:3000/users/3/
+
+### POST
+POST http://localhost:3000/users/
+Content-Type : application/json 
+
+{
+    "user_firstname":"Abdul",
+    "user_lastname":"Kalaam",
+    "user_email":"abdul@email.com",
+    "user_department":"Science"
+}
+
+### DELETE
+ DELETE http://localhost:3000/users/10/
+
+
+### PUT 
+PUT http://localhost:3000/users/6/
+Content-Type:application/json
+
+{
+    "user_firstname":"Himasree",
+    "user_lastname":"Basani",
+    "user_email":"example@ema.com",
+    "user_department":"Engineering"
+}
